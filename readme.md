@@ -20,6 +20,7 @@ Free sources of law are listed beside the paid services. Rules on confidentialit
 - [MyCase](https://www.mycase.com) - Case management with payments and client messaging.
 - [PracticePanther](https://www.practicepanther.com) - Case management with automation of intake and billing.
 - [Smokeball](https://www.smokeball.com) - Case management that records time automatically.
+- [wa2agent](https://wa2agent.link) - Hosted, read-only WhatsApp MCP server that flags promised callbacks in selected client chats for Instinct or Muse.
 
 ## Free law
 
